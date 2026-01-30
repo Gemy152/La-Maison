@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="La Maison - Fine dining restaurant offering exquisite cuisine in an elegant atmosphere">
+    <title>La Maison | Fine Dining Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ========== NAVBAR ========== -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">La Maison</a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#menu" class="nav-link">Menu</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Mobile hamburger menu button -->
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- ========== HERO SECTION ========== -->
+        <section class="hero" id="home">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 class="hero-title">Experience Culinary Excellence</h1>
+                <p class="hero-subtitle">Where tradition meets innovation in every dish</p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">View Menu</a>
+                    <a href="#contact" class="btn btn-secondary">Book a Table</a>
+                </div>
+            </div>
+            <!-- Scroll indicator -->
+            <div class="scroll-indicator">
+                <span>Scroll</span>
+                <div class="scroll-line"></div>
+            </div>
+        </section>
+
+        <!-- ========== MENU SECTION ========== -->
+        <section class="menu-section" id="menu">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-tag">Our Menu</span>
+                    <h2 class="section-title">Curated for Excellence</h2>
+                    <p class="section-description">Each dish is crafted with passion using the finest seasonal ingredients</p>
+                </header>
+
+                <!-- Category filter buttons -->
+                <div class="menu-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="pizza">Pizza</button>
+                    <button class="filter-btn" data-filter="drinks">Drinks</button>
+                    <button class="filter-btn" data-filter="desserts">Desserts</button>
+                </div>
+
+                <!-- Menu items grid -->
+                <div class="menu-grid">
+                    <!-- Pizza Items -->
+                    <article class="menu-card" data-category="pizza">
+                        <div class="menu-card-image">
+                            <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400&h=300&fit=crop" alt="Margherita Pizza">
+                        </div>
+                        <div class="menu-card-content">
+                            <div class="menu-card-header">
+                                <h3>Margherita Classic</h3>
+                                <span class="price">$18</span>
+                            </div>
+                            <p>San Marzano tomatoes, fresh mozzarella, basil, extra virgin olive oil</p>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="pizza">
+                        <div class="menu-card-image">
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&h=300&fit=crop" alt="Truffle Mushroom Pizza">
+                        </div>
+                        <div class="menu-card-content">
+                            <div class="menu-card-header">
+                                <h3>Truffle Mushroom</h3>
+                                <span class="price">$26</span>
+                            </div>
+                            <p>Wild mushroom medley, truffle oil, fontina cheese, fresh thyme</p>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="pizza">
+                        <div class="menu-card-image">
+                            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400&h=300&fit=crop" alt="Prosciutto & Arugula Pizza">
+                        </div>
+                        <div class="menu-card-content">
+                            <div class="menu-card-header">
+                                <h3>Prosciutto & Arugula</h3>
+                                <span class="price">$24</span>
+                            </div>
+                            <p>Prosciutto di Parma, fresh arugula, shaved parmesan, balsamic glaze</p>
+                        </div>
+                    </article>
+
+                    <!-- Drinks Items -->
+                    <article class="menu-card" data-category="drinks">
+                        <div class="menu-card-image">
+                            <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=400&h=300&fit=crop" alt="Signature Cocktail">
+                        </div>
+                        <div class="menu-card-content">
+                            <div class="menu-card-header">
+                                <h3>Sunset Boulevard</h3>
+                                <span class="price">$14</span>
+                            </div>
+                            <p>Aperol, prosecco, blood orange, fresh mint, sparkling water</p>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="drinks">
+                        <div class="menu-card-image">
+                            <img src="https://images.unsplash.com/photo-1536935338788-846bb9981813?w=400&h=300&fit=crop" alt="Red Wine">
+                        </div>
+                        <div class="menu-card-content">
+                            <div class="menu-card-header">
+                                <h3>Tuscan Reserve</h3>
+                                <span class="price">$16</span>
+                            </div>
+                            <p>Premium Chianti Classico, aged 24 months in oak barrels</p>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="drinks">
+                        <div class="menu-card-image">
+                            <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=400&h=300&fit=crop" alt="Espresso Martini">
+                        </div>
+                        <div class="menu-card-content">
+                            <div class="menu-card-header">
+                                <h3>Espresso Martini</h3>
+                                <span class="price">$15</span>
+                            </div>
+                            <p>Vodka, Kahlúa, fresh espresso, vanilla syrup</p>
+                        </div>
+                    </article>
+
+                    <!-- Desserts Items -->
+                    <article class="menu-card" data-category="desserts">
+                        <div class="menu-card-image">
+                            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400&h=300&fit=crop" alt="Tiramisu">
+                        </div>
+                        <div class="menu-card-content">
+                            <div class="menu-card-header">
+                                <h3>Classic Tiramisu</h3>
+                                <span class="price">$12</span>
+                            </div>
+                            <p>Mascarpone cream, espresso-soaked ladyfingers, cocoa dust</p>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="desserts">
+                        <div class="menu-card-image">
+                            <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?w=400&h=300&fit=crop" alt="Panna Cotta">
+                        </div>
+                        <div class="menu-card-content">
+                            <div class="menu-card-header">
+                                <h3>Vanilla Panna Cotta</h3>
+                                <span class="price">$11</span>
+                            </div>
+                            <p>Silky vanilla cream, seasonal berry compote, almond tuile</p>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="desserts">
+                        <div class="menu-card-image">
+                            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400&h=300&fit=crop" alt="Chocolate Fondant">
+                        </div>
+                        <div class="menu-card-content">
+                            <div class="menu-card-header">
+                                <h3>Chocolate Fondant</h3>
+                                <span class="price">$14</span>
+                            </div>
+                            <p>Warm chocolate cake, molten center, vanilla gelato</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== ABOUT SECTION ========== -->
+        <section class="about-section" id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=600&h=700&fit=crop" alt="Head Chef preparing a dish">
+                        <div class="about-image-accent"></div>
+                    </div>
+                    <div class="about-content">
+                        <span class="section-tag">Our Story</span>
+                        <h2 class="section-title">A Legacy of Flavor</h2>
+                        <p class="about-text">
+                            Founded in 2010, La Maison was born from a passion for authentic Italian cuisine 
+                            and a commitment to excellence. Our journey began with a simple vision: to create 
+                            a dining experience that celebrates the art of cooking.
+                        </p>
+                        <p class="about-text">
+                            Under the guidance of Executive Chef Marco Rossi, our kitchen transforms the 
+                            finest seasonal ingredients into unforgettable culinary creations. Every dish 
+                            tells a story of tradition, innovation, and love for food.
+                        </p>
+                        <div class="about-stats">
+                            <div class="stat">
+                                <span class="stat-number">15+</span>
+                                <span class="stat-label">Years of Excellence</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">50k+</span>
+                                <span class="stat-label">Happy Guests</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">3</span>
+                                <span class="stat-label">Michelin Stars</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== GALLERY SECTION ========== -->
+        <section class="gallery-section" id="gallery">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-tag">Gallery</span>
+                    <h2 class="section-title">Moments at La Maison</h2>
+                    <p class="section-description">A visual journey through our restaurant and cuisine</p>
+                </header>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-index="0">
+                        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&h=400&fit=crop" alt="Fine dining dish presentation">
+                        <div class="gallery-overlay">
+                            <span class="gallery-icon">+</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-index="1">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&h=400&fit=crop" alt="Restaurant interior ambiance">
+                        <div class="gallery-overlay">
+                            <span class="gallery-icon">+</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-index="2">
+                        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600&h=400&fit=crop" alt="Chef preparing fresh pasta">
+                        <div class="gallery-overlay">
+                            <span class="gallery-icon">+</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-index="3">
+                        <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?w=600&h=400&fit=crop" alt="Wine cellar selection">
+                        <div class="gallery-overlay">
+                            <span class="gallery-icon">+</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-index="4">
+                        <img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=600&h=400&fit=crop" alt="Dessert artistry">
+                        <div class="gallery-overlay">
+                            <span class="gallery-icon">+</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-index="5">
+                        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&h=400&fit=crop" alt="Restaurant bar area">
+                        <div class="gallery-overlay">
+                            <span class="gallery-icon">+</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Image Modal -->
+        <div class="modal" id="imageModal">
+            <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+            <button class="modal-nav modal-prev" id="modalPrev" aria-label="Previous image">&#10094;</button>
+            <button class="modal-nav modal-next" id="modalNext" aria-label="Next image">&#10095;</button>
+            <img class="modal-image" id="modalImage" src="" alt="Gallery image enlarged">
+        </div>
+
+        <!-- ========== CONTACT SECTION ========== -->
+        <section class="contact-section" id="contact">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <span class="section-tag">Get in Touch</span>
+                        <h2 class="section-title">Reserve Your Table</h2>
+                        <p class="contact-description">
+                            We'd love to hear from you. Whether you're planning a special occasion 
+                            or simply craving exceptional cuisine, reach out to us.
+                        </p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </div>
+                                <div>
+                                    <h4>Location</h4>
+                                    <p>123 Gourmet Street, Downtown</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                                </div>
+                                <div>
+                                    <h4>Phone</h4>
+                                    <p>+1 (555) 123-4567</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                                </div>
+                                <div>
+                                    <h4>Hours</h4>
+                                    <p>Tue - Sun: 5:00 PM - 11:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper">
+                        <form class="contact-form" id="contactForm" novalidate>
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                                <span class="error-message" id="nameError"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                                <span class="error-message" id="emailError"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Your Message</label>
+                                <textarea id="message" name="message" rows="5" placeholder="Tell us about your reservation or inquiry" required></textarea>
+                                <span class="error-message" id="messageError"></span>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                        </form>
+                        <!-- Success message -->
+                        <div class="form-success" id="formSuccess">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                            <h3>Thank You!</h3>
+                            <p>Your message has been sent successfully. We'll be in touch soon.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#home" class="logo">La Maison</a>
+                    <p>Experience the finest Italian cuisine in an atmosphere of timeless elegance.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        </a>
+                        <a href="#" aria-label="Twitter">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>
+                        </a>
+                        <a href="#" aria-label="LinkedIn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 La Maison. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
